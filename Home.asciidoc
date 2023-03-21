@@ -1,0 +1,95 @@
+Welcome to the mini-project wiki!
+[mini project theory - cuonter.pdf](https://github.com/vipweb09/mini-project/files/11033352/mini.project.theory.-.cuonter.pdf)
+
+
+Project -02
+Counters
+
+COUNTER – It is the logical circuit which is used to count the numbers of ripples. It is the combinations of various basic, and universal logic gates and seven segment lights. It starts counting from 0 to F=15, 
+There are two types of counters 
+	Synchronous
+	Asynchronous
+It is further divided into the up or down counter.
+Here we have designed a synchronous up counter.
+Synchronous:- The counter in which same clock is applied to the all flip-flops,  and it counts up to the numbers from where up to we want.
+Asynchronous :- The counter in which the clock is applied to only on the least significant bit flip-flop, and output of the 1 st ff will be the input of the next ff, these is how we obtain the  counting,
+	If there is positive edge trigging 
+	When Q is connected as the input of the next ff  then it will be a down counter.
+	When complement of Q is connected  as the input of the next ff then it will be the up counter.
+	If there is negative edge trigging
+	When Q is connected as the I put of the next ff then it will be the UP-Counter.
+	When complement if the Q is connected as the input of the next ff then it will be a DOWN-COUNTER.
+UP-COUNTER :- It counts from 0 to n.
+DOWN-COUNTER:- It counts from n to 0.
+REQUIREMENT
+S.NO.	Name	Quantity
+1	AND GATE	2
+2	JK FLIP-FLOP	4
+3	IC	1
+4	Seven segment light	1
+5	Connecting wires	As required
+
+AND GATE:-
+Ii is one of the basic logic gate. Which performs the logical operations based on their input.
+If the both inputs are high then the output will be high, and if any of the input is high then output will be low.
+TRUTH TABLE:    1= high, 0= low
+
+![Screenshot_2023-03-22-02-21-00-441_com microsoft office word](https://user-images.githubusercontent.com/121581706/226737781-7e67a681-e6fa-4ea0-8d5b-015ac3d0c772.png)
+
+
+
+
+JK FLIP-FLOP :- It is the combination of the NAND logic, which can store the data up to 1 bit only. It is designed with NAND S-R LATCH with clock trigging.
+As shown in figure and the truth table is as :-
+
+![Screenshot_2023-03-22-02-18-01-100_com microsoft office word](https://user-images.githubusercontent.com/121581706/226737574-cf39e02a-d89c-4cb5-b24d-c75ab67d27a7.png)
+
+
+
+
+
+
+
+IC-7447It is also known as the BCD – SEVEN SEGMENT 
+A BCD Seven segment decoder is a combinational logic circuit that accepts a decimal digit in BCD and generates appropriate output for the segment to display the input decimal digit.
+
+![Screenshot_2023-03-22-02-20-48-055_com microsoft office word](https://user-images.githubusercontent.com/121581706/226737883-e4024686-8332-4b51-9679-94373b917aab.png)
+
+
+
+SEVEN SEGMENT DISPLAY:-
+It is the form of electronic display device for display numerals  . Displays are widely used in digital clocks, electronic meters, basic calculators, and other electronic devices. It may be of Liquid crystal diode(LCD), alight emitting diode (LED) 
+
+
+![Screenshot_2023-03-22-02-22-14-649_com microsoft office word](https://user-images.githubusercontent.com/121581706/226738018-c32c86b3-b5a2-4868-8928-9dce4ad3f50c.png)
+
+
+
+TRUTH TABLE FOR UP COUNTER 0-15
+
+
+![Screenshot_2023-03-22-02-17-46-260_com microsoft office word](https://user-images.githubusercontent.com/121581706/226737199-215ccad0-bd1f-4603-9b18-9901618172db.png)
+
+
+With the help of K-Map we solved the above expression as follows: 
+
+
+![IMG_20230321_230628](https://user-images.githubusercontent.com/121581706/226736742-7b379e2b-4ef4-4ee2-a772-18227810a030.jpg)
+
+![IMG_20230321_230618](https://user-images.githubusercontent.com/121581706/226736757-15c877a2-052e-4c05-9ab4-78b09fac9f3b.jpg)
+
+![IMG_20230321_230606](https://user-images.githubusercontent.com/121581706/226736766-60332f4f-a964-443f-980b-6075e0d5c53a.jpg)
+
+
+![IMG_20230321_230537](https://user-images.githubusercontent.com/121581706/226736768-6193a94b-35cc-4801-9b49-98759419ccff.jpg)
+
+
+
+
+NOW THE CIRCUIT CAN BE DERIVED AS 👍 
+
+
+![IMG_20230321_232458](https://user-images.githubusercontent.com/121581706/226734793-fafd2e6a-160e-4c21-9bab-2fd5b2197c80.png)
+
+RESULT : WE HAVE SUCCESSFULLY DESIGNED THE 4-BIT SYNCHRONOUS UP-COUNTE
+
